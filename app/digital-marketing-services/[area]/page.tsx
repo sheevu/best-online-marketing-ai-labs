@@ -68,10 +68,10 @@ export async function generateMetadata({
     return generateCityMetadata({ params: Promise.resolve({ city: area }) });
   const a = areaBySlug(cleanAreaSlug(area));
   if (!a) return {};
-  const preferredTitle = `Digital Marketing in ${a.name} | Sudarshan AI Labs`;
+  const preferredTitle = `Digital Marketing in ${a.name}, Lucknow | Sudarshan AI Labs`;
   const title = preferredTitle.length <= 60
     ? preferredTitle
-    : `Digital Marketing | ${a.name}, Lucknow`;
+    : `Digital Marketing in ${a.name}, Lucknow`;
   return {
     title,
     description: a.meta,
